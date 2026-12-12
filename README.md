@@ -1,4 +1,4 @@
-# Aide
+# Personal Assistant
 
 A Streamlit personal assistant UI connected to an n8n webhook.
 
